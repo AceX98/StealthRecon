@@ -1,0 +1,17 @@
+# Compiled binaries
+*.exe
+*.dll
+*.o
+*.obj
+
+# Build artifacts
+build/
+bin/
+
+# Reports (optional - remove if you want report.txt tracked)
+report.txt
+recon_screenshot.bmp
+
+# VS / MinGW
+.vs/
+*.user
