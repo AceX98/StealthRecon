@@ -180,11 +180,11 @@ TC-13  ✅  Zero unclosed handles (handle-leak test)
 
 ## Team
 
-| Member | Roll No. | Modules |
-|--------|----------|---------|
-| **Abdul Haseeb** | 2500710 | `ProcessFinder` · `ClassicInjector` · `IInjector` · `main.cpp` · CLI |
-| **Muhammad Faizan Adil** | 2500648 | `ReconOrchestrator` · `SystemProfiler` · `FileHunter` · `ScreenshotCapture` |
-| **Akash Zahra** | 2500628 | `Wifi` (CredentialDumper) · `Exfile` (TCP) · Report gen · Test cases · Risk analysis |
+| Member  | Modules |
+|---------|---------|
+| **Abdul Haseeb**  | `ProcessFinder` · `ClassicInjector` · `IInjector` · `main.cpp` · CLI |
+| **Muhammad Faizan Adil** | `ReconOrchestrator` · `SystemProfiler` · `FileHunter` · `ScreenshotCapture` |
+| **Akash Zahra**  | `Wifi` (CredentialDumper) · `Exfile` (TCP) · Report gen · Test cases · Risk analysis |
 
 ---
 
